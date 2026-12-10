@@ -1,150 +1,241 @@
 
+<!-- =============== HERO SECTION =============== -->
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=220&section=header&text=SHIVAM%20MADDHESHIYA&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Automation%20Engineer%20%7C%20Python%20Developer&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:030712,50:111827,100:312E81&text=SHIVAM%20MADDHESHIYA&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20AUTOMATION%20ENGINEER%20%7C%20PYTHON%20DEVELOPER&descSize=14&descAlignY=58&animation=fadeIn&stroke=6366F1&strokeWidth=1"/>
 </p>
 
 <h3 align="center">
-  Building Automation. Developing Applications. Exploring AI.
+  <code>ENGINEERING THE FUTURE THROUGH CODE.</code>
 </h3>
 
 <p align="center">
-  <a href="https://github.com/Shivammad132">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="https://www.linkedin.com/in/shivam-maddheshiya-685b9426a/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Shivammad132&style=for-the-badge&color=blueviolet"/>
+  <img src="https://img.shields.io/badge/BUILDING-AUTOMATION-6366F1?style=flat-square"/>
+  <img src="https://img.shields.io/badge/EXPLORING-ARTIFICIAL%20INTELLIGENCE-8B5CF6?style=flat-square"/>
+  <img src="https://img.shields.io/badge/FOCUSED-ENGINEERING-06B6D4?style=flat-square"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Shivammad132">GitHub</a>
+  &nbsp; ◆ &nbsp;
+  <a href="https://www.linkedin.com/in/shivam-maddheshiya-685b9426a/">LinkedIn</a>
+  &nbsp; ◆ &nbsp;
+  <a href="https://github.com/Shivammad132?tab=repositories">Projects</a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+<!-- =============== ABOUT =============== -->
 
-Hello! I'm **Shivam Maddheshiya**, a Software Automation Engineer Trainee and technology enthusiast from India.
+## ◈ 01 — THE DEVELOPER
 
-I enjoy building automation frameworks, developing backend applications, and exploring emerging technologies.
+<table>
+<tr>
+<td width="65%" valign="top">
 
-- 🔭 Currently working with Selenium Automation.
-- 🧪 Learning advanced automation framework development.
-- 🐍 Building applications using Python, Django and FastAPI.
-- ☁️ Exploring AWS, Docker and CI/CD.
-- 🤖 Interested in Generative AI and Agentic AI.
-- 🎯 Focused on writing clean, maintainable and scalable code.
+### Hello, I'm Shivam.
 
----
+I'm a Software Automation Engineer Trainee passionate about engineering reliable software, intelligent automation and modern applications.
 
-## ⚡ Technical Skills
+I enjoy transforming ideas into practical solutions through code, experimentation and continuous improvement.
 
-### Programming Languages
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css"/>
-</p>
+- Currently exploring advanced Selenium automation.
+- Building Java-based testing frameworks.
+- Developing with Python, Django and FastAPI.
+- Exploring Cloud, DevOps and AI technologies.
+- Continuously improving my engineering skills.
 
-### Automation & Testing
-<p>
-<img src="https://skillicons.dev/icons?i=selenium,jenkins,maven"/>
-</p>
+</td>
+<td width="35%" align="center" valign="middle">
 
-**Working with:**
-- Selenium WebDriver
-- TestNG & Cucumber
-- Page Object Model (POM)
-- Data-Driven Testing
-- XPath & Web Locators
-- Extent Reports
-- Manual Testing Fundamentals
-- API Testing & Postman
+<img src="https://skillicons.dev/icons?i=python,java,selenium,django,fastapi,react,aws,docker,git,github&perline=2" />
 
-### Backend & Frontend Development
-<p>
-<img src="https://skillicons.dev/icons?i=django,fastapi,react,bootstrap"/>
-</p>
-
-### Database, Cloud & DevOps
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,aws,docker,git,github"/>
-</p>
+</td>
+</tr>
+</table>
 
 ---
 
-## 🚀 Featured Projects
+<!-- =============== TECH STACK =============== -->
 
-### 01. Selenium Automation Framework
-A structured Selenium automation framework using Java and TestNG.
+## ◈ 02 — TECHNOLOGY ARSENAL
+
+### PROGRAMMING
+<p>
+<img src="https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=3776AB"/>
+<img src="https://img.shields.io/badge/Java-0B1220?style=for-the-badge&logo=openjdk&logoColor=ED8B00"/>
+<img src="https://img.shields.io/badge/JavaScript-0B1220?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
+</p>
+
+### AUTOMATION & QUALITY ENGINEERING
+<p>
+<img src="https://img.shields.io/badge/Selenium-0B1220?style=for-the-badge&logo=selenium&logoColor=43B02A"/>
+<img src="https://img.shields.io/badge/TestNG-0B1220?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Cucumber-0B1220?style=for-the-badge&logo=cucumber&logoColor=23D96C"/>
+<img src="https://img.shields.io/badge/Maven-0B1220?style=for-the-badge&logo=apachemaven&logoColor=C71A36"/>
+<img src="https://img.shields.io/badge/Postman-0B1220?style=for-the-badge&logo=postman&logoColor=FF6C37"/>
+</p>
+
+### DEVELOPMENT
+<p>
+<img src="https://img.shields.io/badge/Django-0B1220?style=for-the-badge&logo=django&logoColor=44B78B"/>
+<img src="https://img.shields.io/badge/FastAPI-0B1220?style=for-the-badge&logo=fastapi&logoColor=009688"/>
+<img src="https://img.shields.io/badge/React-0B1220?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Bootstrap-0B1220?style=for-the-badge&logo=bootstrap&logoColor=7952B3"/>
+</p>
+
+### CLOUD & DEVOPS
+<p>
+<img src="https://img.shields.io/badge/AWS-0B1220?style=for-the-badge&logo=amazonaws&logoColor=FF9900"/>
+<img src="https://img.shields.io/badge/Docker-0B1220?style=for-the-badge&logo=docker&logoColor=2496ED"/>
+<img src="https://img.shields.io/badge/Jenkins-0B1220?style=for-the-badge&logo=jenkins&logoColor=D24939"/>
+<img src="https://img.shields.io/badge/Git-0B1220?style=for-the-badge&logo=git&logoColor=F05032"/>
+<img src="https://img.shields.io/badge/MySQL-0B1220?style=for-the-badge&logo=mysql&logoColor=4479A1"/>
+</p>
+
+---
+
+<!-- =============== PROJECTS =============== -->
+
+## ◈ 03 — SELECTED ENGINEERING PROJECTS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01 / SELENIUM FRAMEWORK
+
+**Automation Engineering**
+
+A Java and Selenium-based automation framework.
 
 - Page Object Model
-- TestNG Annotations
+- TestNG
+- Data-Driven Testing
 - Explicit Waits
-- Data Providers
 - Extent Reports
-- Screenshot Capture
 
-### 02. E-Commerce Automation
-Automating end-to-end e-commerce user journeys.
+<a href="https://github.com/Shivammad132?tab=repositories">EXPLORE PROJECT →</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 02 / E-COMMERCE TESTING
+
+**End-to-End Automation**
+
+Automating real-world shopping workflows.
 
 - Product selection
-- Add to cart
-- Checkout verification
-- UI validation
+- Cart validation
+- Checkout workflows
+- UI verification
 
-### 03. Cucumber Selenium Framework
-A Behavior Driven Development (BDD) automation project.
+<a href="https://github.com/Shivammad132?tab=repositories">EXPLORE PROJECT →</a>
 
-- Gherkin Feature Files
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03 / CUCUMBER FRAMEWORK
+
+**BDD Automation**
+
+Behavior-driven testing with Cucumber.
+
+- Gherkin
+- Feature Files
 - Step Definitions
-- Hooks
-- Test Runner
+- Hooks & Runner
 - Regression Tags
 
-### 04. Developer Portfolio
-A modern portfolio project showcasing development skills, projects and learning journey.
+<a href="https://github.com/Shivammad132?tab=repositories">EXPLORE PROJECT →</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 04 / DEVELOPER PORTFOLIO
+
+**Web Development**
+
+An interactive developer portfolio.
+
+- React
+- Python & Django
+- FastAPI
+- Framer Motion
+- Modern UI
+
+<a href="https://github.com/Shivammad132?tab=repositories">EXPLORE PROJECT →</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- =============== CERTIFICATIONS =============== -->
+
+## ◈ 04 — CERTIFICATIONS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ORACLE / 2025
+
+**Oracle Cloud Infrastructure 2025 Certified Generative AI Professional**
+
+</td>
+<td width="50%" valign="top">
+
+### ORACLE / 2026
+
+**Agentic AI Certified Foundations Associate**
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- =============== ANALYTICS =============== -->
+
+## ◈ 05 — GITHUB ANALYTICS
 
 <p align="center">
-  <a href="https://github.com/Shivammad132?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20All%20Projects-View%20Repositories-2962FF?style=for-the-badge&logo=github"/>
-  </a>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shivammad132&show_icons=true&theme=transparent&hide_border=true&title_color=818CF8&icon_color=22D3EE&text_color=C9D1D9&bg_color=030712"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivammad132&layout=compact&theme=transparent&hide_border=true&title_color=818CF8&text_color=C9D1D9&bg_color=030712"/>
+</p>
+
+<p align="center">
+  <img width="85%" src="https://streak-stats.demolab.com?user=Shivammad132&theme=transparent&hide_border=true&ring=818CF8&fire=22D3EE&currStreakLabel=818CF8&sideLabels=C9D1D9&background=030712"/>
 </p>
 
 ---
 
-## 🏆 Certifications
+<!-- =============== CONNECT =============== -->
 
-- 🥇 Oracle Cloud Infrastructure 2025 Certified Generative AI Professional
-- 🥇 Agentic AI Certified Foundations Associate
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shivammad132&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivammad132&layout=compact&theme=tokyonight&hide_border=true" width="49%"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Shivammad132&theme=tokyonight&hide_border=true" width="70%"/>
-</p>
-
----
-
-## 🤝 Let's Connect
+## ◈ 06 — CONNECT WITH ME
 
 <p align="center">
   <a href="https://github.com/Shivammad132">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+    <img src="https://img.shields.io/badge/GITHUB-030712?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
   </a>
   <a href="https://www.linkedin.com/in/shivam-maddheshiya-685b9426a/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+    <img src="https://img.shields.io/badge/LINKEDIN-030712?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
   </a>
 </p>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:111827,100:030712&height=120&section=footer"/>
+</p>
 
 <h3 align="center">
-  💡 "Learn continuously. Build fearlessly. Improve every day."
+  <code>THINK. BUILD. AUTOMATE. EVOLVE.</code>
 </h3>
 
 <p align="center">
-  ⭐ Thanks for visiting my profile!
+  <sub>Designed & engineered by Shivam Maddheshiya © 2026</sub>
 </p>
